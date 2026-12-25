@@ -2,9 +2,9 @@
  * Hält die App auf dem Gerät vor, damit sie ohne Internet startet. `vite.config.ts` setzt beim Bauen
  * Fassung, Dateiliste und Hauptdatei ein und legt das Ergebnis als `sw.js` neben `index.html`.
  */
-const FASSUNG = '6d37f920544e';
-const DATEIEN = ["assets/dist-CxbayDaX.js","assets/index-CEHm_N8y.js","assets/index-Drx4uUm-.css","assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2","assets/old-standard-tt-latin-400-italic-CCwC87fu.woff2","assets/old-standard-tt-latin-400-normal-CksAFory.woff2","assets/old-standard-tt-latin-700-normal-DLkH_MDP.woff2","manifest.webmanifest","symbol-192.png","symbol-512.png","symbol-apple-180.png","symbol-maskierbar-512.png","symbol.svg"];
-const HAUPTDATEI = 'assets/index-CEHm_N8y.js';
+const FASSUNG = '56320cf442e3';
+const DATEIEN = ["assets/dist-CxbayDaX.js","assets/index-DD_qQ9L7.js","assets/index-Drx4uUm-.css","assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2","assets/old-standard-tt-latin-400-italic-CCwC87fu.woff2","assets/old-standard-tt-latin-400-normal-CksAFory.woff2","assets/old-standard-tt-latin-700-normal-DLkH_MDP.woff2","manifest.webmanifest","symbol-192.png","symbol-512.png","symbol-apple-180.png","symbol-maskierbar-512.png","symbol.svg"];
+const HAUPTDATEI = 'assets/index-DD_qQ9L7.js';
 
 /** Andere Seiten derselben Adresse und die geladenen Lieder haben eigene Ablagen, die hier niemand anfasst. */
 const VORSILBE = 'stay-in-tune-app-';
