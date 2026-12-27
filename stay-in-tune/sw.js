@@ -2,9 +2,9 @@
  * Hält die App auf dem Gerät vor, damit sie ohne Internet startet. `vite.config.ts` setzt beim Bauen
  * Fassung, Dateiliste und Hauptdatei ein und legt das Ergebnis als `sw.js` neben `index.html`.
  */
-const FASSUNG = 'ad5fb6ec1f9f';
-const DATEIEN = ["assets/dist-CxbayDaX.js","assets/index-Cg0r_0S9.js","assets/index-kR4xdNIj.css","assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2","assets/old-standard-tt-latin-400-italic-CCwC87fu.woff2","assets/old-standard-tt-latin-400-normal-CksAFory.woff2","assets/old-standard-tt-latin-700-normal-DLkH_MDP.woff2","manifest.webmanifest","symbol-192.png","symbol-512.png","symbol-apple-180.png","symbol-maskierbar-512.png","symbol.svg"];
-const HAUPTDATEI = 'assets/index-Cg0r_0S9.js';
+const FASSUNG = '6288226e7f9e';
+const DATEIEN = ["assets/cello-BBWfIEwb.mp3","assets/chor-Cx5CucbU.mp3","assets/dist-CxbayDaX.js","assets/fagott-BbscG1_Q.mp3","assets/index-BLHnpunx.js","assets/index-yg6C-aHL.css","assets/klavier-BRhlo6Bh.mp3","assets/libre-franklin-latin-wght-normal-CLTz0ja0.woff2","assets/oboe-BKvSYmKA.mp3","assets/old-standard-tt-latin-400-italic-CCwC87fu.woff2","assets/old-standard-tt-latin-400-normal-CksAFory.woff2","assets/old-standard-tt-latin-700-normal-DLkH_MDP.woff2","assets/violine-Be3mVUsJ.mp3","klaenge-lizenz.txt","manifest.webmanifest","symbol-192.png","symbol-512.png","symbol-apple-180.png","symbol-maskierbar-512.png","symbol.svg"];
+const HAUPTDATEI = 'assets/index-BLHnpunx.js';
 
 /** Andere Seiten derselben Adresse und die geladenen Lieder haben eigene Ablagen, die hier niemand anfasst. */
 const VORSILBE = 'stay-in-tune-app-';
